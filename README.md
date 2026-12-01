@@ -1,5 +1,11 @@
 # BTC scalp race bot — btc-race-4h-20261201-1000
 
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/tothimai196xx-lgtm/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/tothimai196xx-lgtm/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+
+Built for the [BTC scalp race on 1-minute bars](https://make.fun/bounty/btc-race-4h-20261201-1000) bounty on make.fun. Referral code: `wxz47nrz`.
+
 ![harness](https://img.shields.io/badge/harness-bars--replay%2Fv1-blue)
 ![runtime](https://img.shields.io/badge/runtime-python3.13-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
